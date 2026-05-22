@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f3f6;
+    color: #212121;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #2874f0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo i {
+    color: #ffcc00;
+}
+
+/* SEARCH BAR */
+.search-bar {
+    flex: 1;
+    display: flex;
+    max-width: 500px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 13px 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-bar button {
+    background: #ff9f00;
+    border: none;
+    padding: 13px 20px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 0 4px 4px 0;
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background: #fb8c00;
+}
+
+/* NAVIGATION */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #ff9f00;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #fb8c00;
+}
+
+/* SECTION */
+section {
+    padding: 70px 20px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+    color: #2874f0;
+}
+
+/* PLATFORMS */
+.platform-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.platform-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.platform-card:hover {
+    transform: translateY(-8px);
+}
+
+.platform-card i {
+    font-size: 48px;
+    color: #2874f0;
+    margin-bottom: 15px;
+}
+
+.platform-card h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* OFFERS */
+.offer-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.offer-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: scale(1.03);
+}
+
+.offer-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.offer-content {
+    padding: 20px;
+}
+
+.offer-content h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.offer-content p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.offer-content button {
+    background: #2874f0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.offer-content button:hover {
+    background: #0f5cc0;
+}
+
+/* COUPONS */
+.coupon-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.coupon-card {
+    background: linear-gradient(135deg, #2874f0, #0f5cc0);
+    color: white;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+}
+
+.coupon-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.coupon-card button {
+    margin-top: 15px;
+    background: #ff9f00;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* FLASH SALE */
+.flash-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flash-card {
+    background: white;
+    padding: 30px;
+    border-left: 6px solid #ff9f00;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+    min-width: 300px;
+    flex: 1;
+    text-align: center;
+}
+
+.flash-card h3 {
+    color: #2874f0;
+    margin-bottom: 10px;
+}
+
+.flash-card span {
+    display: block;
+    margin-top: 15px;
+    color: #ff9f00;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #172337;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.socials {
+    margin: 20px 0;
+}
+
+.socials i {
+    font-size: 26px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover {
+    color: #ff9f00;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .search-bar {
+        order: 3;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+}

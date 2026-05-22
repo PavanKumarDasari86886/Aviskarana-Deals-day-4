@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviskarana Deals | Best Online Offers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-tags"></i>
+                <span>Aviskarana Deals</span>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for deals, products, stores...">
+                <button onclick="searchDeals()">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#platforms">Platforms</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#coupons">Coupons</a></li>
+                <li><a href="#flash">Flash Sale</a></li>
+            </ul>
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Best Discount Deals Every Day</h1>
+            <p>Find amazing discounts from top shopping websites in one place.</p>
+            <a href="#offers" class="hero-btn">Shop Offers</a>
+        </div>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section id="platforms">
+        <h2>Top Shopping Platforms</h2>
+
+        <div class="platform-grid">
+            <div class="platform-card">
+                <i class="fab fa-amazon"></i>
+                <h3>Amazon</h3>
+                <p>Electronics, Fashion, Appliances</p>
+            </div>
+
+            <div class="platform-card">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Flipkart</h3>
+                <p>Mobiles, Gadgets, Home Products</p>
+            </div>
+
+            <div class="platform-card">
+                <i class="fas fa-tshirt"></i>
+                <h3>Myntra</h3>
+                <p>Fashion Deals</p>
+            </div>
+
+            <div class="platform-card">
+                <i class="fas fa-gift"></i>
+                <h3>Ajio</h3>
+                <p>Clothing Discounts</p>
+            </div>
+
+            <div class="platform-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Croma</h3>
+                <p>Electronics Offers</p>
+            </div>
+
+            <div class="platform-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Swiggy</h3>
+                <p>Food Discounts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers">
+        <h2>Trending Deals</h2>
+
+        <div class="offer-grid">
+
+            <div class="offer-card" data-name="amazon electronics">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Amazon Offer">
+                <div class="offer-content">
+                    <h3>Amazon Electronics Sale</h3>
+                    <p>Up to 50% OFF on gadgets</p>
+                    <button onclick="visitDeal('https://www.amazon.in')">Visit Deal</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-name="flipkart mobiles">
+                <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5" alt="Flipkart Offer">
+                <div class="offer-content">
+                    <h3>Flipkart Mobile Bonanza</h3>
+                    <p>Extra ₹5000 OFF</p>
+                    <button onclick="visitDeal('https://www.flipkart.com')">Visit Deal</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-name="myntra fashion">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Myntra Offer">
+                <div class="offer-content">
+                    <h3>Myntra Fashion Sale</h3>
+                    <p>Buy 2 Get 1 Free</p>
+                    <button onclick="visitDeal('https://www.myntra.com')">Visit Deal</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-name="ajio clothing">
+                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050" alt="Ajio Offer">
+                <div class="offer-content">
+                    <h3>Ajio Mega Sale</h3>
+                    <p>Flat 65% OFF</p>
+                    <button onclick="visitDeal('https://www.ajio.com')">Visit Deal</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- COUPONS -->
+    <section id="coupons">
+        <h2>Coupon Codes</h2>
+
+        <div class="coupon-grid">
+            <div class="coupon-card">
+                <h3>AMAZON50</h3>
+                <p>Flat 50% OFF</p>
+                <button onclick="copyCoupon('AMAZON50')">Copy Code</button>
+            </div>
+
+            <div class="coupon-card">
+                <h3>SWIGGY100</h3>
+                <p>₹100 OFF Food Orders</p>
+                <button onclick="copyCoupon('SWIGGY100')">Copy Code</button>
+            </div>
+
+            <div class="coupon-card">
+                <h3>MYNTRA30</h3>
+                <p>30% Fashion Discount</p>
+                <button onclick="copyCoupon('MYNTRA30')">Copy Code</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLASH SALE -->
+    <section id="flash">
+        <h2>Flash Sale</h2>
+
+        <div class="flash-container">
+            <div class="flash-card">
+                <h3>Amazon Mega Deal</h3>
+                <p>Limited electronics sale</p>
+                <span id="timer1">Ends in 02:45:20</span>
+            </div>
+
+            <div class="flash-card">
+                <h3>Flipkart Smartphone Sale</h3>
+                <p>Special mobile discounts</p>
+                <span id="timer2">Ends in 01:15:42</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Aviskarana Deals</h2>
+        <p>Your one-stop destination for online discount offers.</p>
+
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+
+        <p>© 2026 Aviskarana Deals. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
